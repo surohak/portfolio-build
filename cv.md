@@ -2,7 +2,7 @@
 
 Yerevan, Armenia, remote · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surhak.vercel.app](https://surhak.vercel.app/)
 
-PDF version: [Suren Hakobyan - Senior Software Engineer - Frontend Full-Stack - CV.pdf](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Senior%20Software%20Engineer%20-%20Frontend%20Full-Stack%20-%20CV.pdf)
+PDF version: [Suren Hakobyan - Senior Frontend Full-Stack Engineer - CV.pdf](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Senior%20Frontend%20Full-Stack%20Engineer%20-%20CV.pdf)
 
 ## About
 
