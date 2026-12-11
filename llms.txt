@@ -7,7 +7,7 @@ Contact: surhak96@gmail.com
 ## CV
 
 - [CV as Markdown](https://surhak.vercel.app/cv.md): full CV in plain text, same content as the PDF
-- [CV as PDF](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Senior%20Frontend%20Engineer%20-%20CV.pdf)
+- [CV as PDF](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Senior%20Software%20Engineer%20-%20Frontend%20Full-Stack%20-%20CV.pdf)
 
 ## Pages
 
