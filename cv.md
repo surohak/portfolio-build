@@ -1,12 +1,12 @@
-# Suren Hakobyan, Senior Software Engineer · Frontend-focused Full-Stack · Agentic Engineering & AI Enablement
+# Suren Hakobyan, Forward Deployed Engineer · Frontend-focused · Agentic Engineering & AI Enablement
 
 Yerevan, Armenia, remote · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surhak.vercel.app](https://surhak.vercel.app/)
 
-PDF version: [Suren Hakobyan - Senior Frontend Full-Stack Engineer - CV.pdf](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Senior%20Frontend%20Full-Stack%20Engineer%20-%20CV.pdf)
+PDF version: [Suren Hakobyan - Forward Deployed Engineer - Senior Frontend - CV.pdf](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Forward%20Deployed%20Engineer%20-%20Senior%20Frontend%20-%20CV.pdf)
 
 ## About
 
-I build the hard part of product UI: editors, workflow builders and AI features, in high-performance web apps that millions of people use daily. Frontend-focused full-stack: I also build the APIs, databases and backend services behind that UI, in Node.js/TypeScript, GraphQL and PHP. Over 9+ years, I've shipped production products for Picsart (400M+ users), Warner Music Group, Empire, Simplified, JobLeads and Toptal, specializing in complex visual editors (Canvas, Konva.js, Fabric.js), node-based workflow builders (React Flow), AI-integrated interfaces and scalable SaaS architecture. Full ownership mindset: from architecture planning and CI/CD setup to mentoring teams, code reviews and stakeholder communication. I work agent-first every day (Claude Code, Cursor, Codex, MCP servers and CLIs) with specs, reusable skills and review gates, so the speed shows up as shipped work. I build the system around coding agents, not just use them: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and a learning loop where review comments from merged PRs become rules the agents load at planning and review. I also wrote an MCP server that runs parallel agent sessions in containers.
+I build the hard part of product UI: editors, workflow builders and AI features, in high-performance web apps that millions of people use daily. Frontend-focused, and I also build the APIs, databases and backend services behind that UI, in Node.js/TypeScript, GraphQL and PHP. I work directly with business stakeholders: I gather requirements, translate them into technical specifications, build the solution and support it in production, as I did for Warner Music Group and Empire. Over 9+ years, I've shipped production products for Picsart (400M+ users), Warner Music Group, Empire, Simplified, JobLeads and Toptal, specializing in complex visual editors (Canvas, Konva.js, Fabric.js), node-based workflow builders (React Flow), AI-integrated interfaces and scalable SaaS architecture. Full ownership mindset: from architecture planning and CI/CD setup to mentoring teams, code reviews and stakeholder communication. I work agent-first every day (Claude Code, Cursor, Codex, MCP servers and CLIs) with specs, reusable skills and review gates, so the speed shows up as shipped work. I build the system around coding agents, not just use them: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and a learning loop where review comments from merged PRs become rules the agents load at planning and review. I also wrote an MCP server that runs parallel agent sessions in containers.
 
 ## Experience
 
@@ -27,7 +27,7 @@ Full-time on Toptal's in-house product team, building Toptal's own Applicant Tra
 ### Founder, inflyu
 11/2025 - Present · Yerevan, Armenia, remote · https://inflyu.com
 
-Solo-built AI creative platform with 10,000+ organic sign-ups, driven by an autonomous learning loop that makes every generation smarter. I own product, architecture, frontend, backend, mobile and growth. AI agents write most of the code under rules and review gates I designed.
+Solo-built AI creative platform with 17,000+ organic sign-ups, driven by an autonomous learning loop that makes every generation smarter. I own product, architecture, frontend, backend, mobile and growth. AI agents write most of the code under rules and review gates I designed.
 
 - Autonomous learning loop: post analytics feed back into prompt scores, shifting from AI quality to real engagement as accounts mature
 - RAG on Pinecone: top performers return as few-shot examples, rejected results as anti-examples; nightly prompt evolution with 80/20 explore/exploit
