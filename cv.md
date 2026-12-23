@@ -10,7 +10,7 @@ PDF version: [Suren_Hakobyan_Senior_Frontend_Engineer.pdf](https://surhak.vercel
 
 ## Summary
 
-Senior Frontend Engineer with 9+ years building web products at Picsart, Simplified, JobLeads and Toptal, and for Warner Music Group and Empire through ENKE Systems. I work directly with business stakeholders: I gather requirements, write the technical specification, build the product and support it in production. Strongest in visual editors (Canvas, Konva.js, Fabric.js), workflow builders (React Flow) and AI features. Solo-built inflyu, an AI product with nearly 20,000 users.
+Senior Frontend Engineer with 9+ years building web products at Picsart, Simplified, JobLeads and Toptal, and for Warner Music Group and Empire through ENKE Systems. I work directly with business stakeholders: I gather requirements, write the technical specification, build the product and support it in production. Strongest in visual editors (Canvas, Konva.js, Fabric.js), workflow builders (React Flow) and AI features. Independently built inflyu, an AI Studio with nearly 20k users.
 
 ## Work Experience
 
@@ -95,11 +95,11 @@ Mar 2018 - Nov 2021
 
 ### [inflyu](https://inflyu.com)
 
-Solo-built AI product, frontend to backend
+Independently built AI Studio, frontend to backend
 
 2025 - Present
 
-- Designed, built and launched it alone: web app, Expo mobile app, payments. Nearly 20,000 users.
+- Designed, built and launched it alone: web app, Expo mobile app, payments. Nearly 20k users.
 - Built image and video editors, a node-based canvas, and a router over 25 AI models with automatic fallback.
 - Built RAG search over prompts, styles and personas (Pinecone), Stripe subscriptions with a credits ledger, and a job queue with safe retries and automatic refunds.
 - Stack: Next.js, React, TypeScript, Zustand, TanStack Query, Node.js, PostgreSQL, Prisma, Vercel, Cloudflare.
