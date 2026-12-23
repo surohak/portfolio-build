@@ -1,129 +1,148 @@
-# Suren Hakobyan, Forward Deployed Engineer · Frontend-focused · Agentic Engineering & AI Enablement
+# Suren Hakobyan
 
-Yerevan, Armenia, remote · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surhak.vercel.app](https://surhak.vercel.app/)
+**Senior Frontend Engineer | Forward Deployed Engineer**
 
-PDF version: [Suren Hakobyan - Forward Deployed Engineer - Senior Frontend - CV.pdf](https://surhak.vercel.app/files/Suren%20Hakobyan%20-%20Forward%20Deployed%20Engineer%20-%20Senior%20Frontend%20-%20CV.pdf)
+React, Next.js, Vue, Nuxt, TypeScript, Node.js | Agentic AI | LLM | RAG | MCP
 
-## About
+Yerevan, Armenia · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surhak.vercel.app](https://surhak.vercel.app/)
 
-I build the hard part of product UI: editors, workflow builders and AI features, in high-performance web apps that millions of people use daily. Frontend-focused, and I also build the APIs, databases and backend services behind that UI, in Node.js/TypeScript, GraphQL and PHP. I work directly with business stakeholders: I gather requirements, translate them into technical specifications, build the solution and support it in production, as I did for Warner Music Group and Empire. Over 9+ years, I've shipped production products for Picsart (400M+ users), Warner Music Group, Empire, Simplified, JobLeads and Toptal, specializing in complex visual editors (Canvas, Konva.js, Fabric.js), node-based workflow builders (React Flow), AI-integrated interfaces and scalable SaaS architecture. Full ownership mindset: from architecture planning and CI/CD setup to mentoring teams, code reviews and stakeholder communication. I work agent-first every day (Claude Code, Cursor, Codex, MCP servers and CLIs) with specs, reusable skills and review gates, so the speed shows up as shipped work. I build the system around coding agents, not just use them: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and a learning loop where review comments from merged PRs become rules the agents load at planning and review. I also wrote an MCP server that runs parallel agent sessions in containers.
+PDF version: [Suren_Hakobyan_Senior_Frontend_Engineer.pdf](https://surhak.vercel.app/files/Suren_Hakobyan_Senior_Frontend_Engineer.pdf)
 
-## Experience
+## Summary
 
-### Senior Frontend Engineer, Toptal
-06/2026 - Present · Remote
+Senior Frontend Engineer with 9+ years building web products at Picsart, Simplified, JobLeads and Toptal, and for Warner Music Group and Empire through ENKE Systems. I work directly with business stakeholders: I gather requirements, write the technical specification, build the product and support it in production. Strongest in visual editors (Canvas, Konva.js, Fabric.js), workflow builders (React Flow) and AI features. Solo-built inflyu, an AI product with nearly 20,000 users.
 
-Full-time on Toptal's in-house product team, building Toptal's own Applicant Tracking System (ATS): the hiring platform that powers how Toptal screens and moves candidates through hiring. Working in a large-scale React + TypeScript monorepo backed by GraphQL.
+## Work Experience
 
-- Built frontend for an interactive, node-based workflow builder in React + TypeScript on a canvas engine (React Flow): drag-and-drop editing, real-time branching visualization, and pan/zoom controls
-- Built my agentic engineering setup for the ATS monorepo: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and a learning loop that turns merged-PR review comments into rules loaded at planning and review. MCP integrations (Jira, Confluence, Figma, Chrome DevTools, Slack) and CLIs take tickets to PRs
-- Wrote an MCP server for our internal agent platform that runs parallel containerized agent sessions, each on its own git worktree
-- Built data-intensive dashboards on GraphQL (Apollo Client): server-driven filtering, bulk actions, pagination, and complex state management
-- Shipped reusable, accessible UI building blocks across the product: dynamic forms, file upload, browser media capture, and rich content
-- Contributed components and icons to a Tailwind-based design system, applying token-driven theming and consistent UI patterns
-- Delivered frontend modernization work in a large monorepo: module and route refactors, service decoupling, unit and component testing (Jest, React Testing Library), and code review
-- Own initiatives from concept to production across the stack: GraphQL API layer, database changes, services and background jobs in Node.js/TypeScript, with backend tests and code review
+### Toptal
 
-### Founder, inflyu
-11/2025 - Present · Yerevan, Armenia, remote · https://inflyu.com
+Remote, in-house product team
 
-Solo-built AI creative platform with 17,000+ organic sign-ups, driven by an autonomous learning loop that makes every generation smarter. I own product, architecture, frontend, backend, mobile and growth. AI agents write most of the code under rules and review gates I designed.
+Senior Frontend Engineer
 
-- Autonomous learning loop: post analytics feed back into prompt scores, shifting from AI quality to real engagement as accounts mature
-- RAG on Pinecone: top performers return as few-shot examples, rejected results as anti-examples; nightly prompt evolution with 80/20 explore/exploit
-- Long AI jobs on 300s serverless: a 4-step QStash pipeline with idempotency keys, retries and automatic refunds
-- Model router over 25 image, video and language models with health-based failover
-- AI Image and Video Editors with 20+ tools each, a node-based Canvas and auto-posting to 6 platforms
-- Stack: Next.js, React, TypeScript, Zustand, TanStack Query, Turborepo, PostgreSQL, Prisma, QStash, Pinecone, FFmpeg, Stripe, React Native, Expo
+Jun 2026 - Present
 
-### Frontend Software Engineer, JobLeads
-07/2024 - 06/2026 · Hamburg, Germany, remote
+- Built the frontend of a node-based workflow builder in React, TypeScript and React Flow for Toptal's own Applicant Tracking System.
+- Built an AI development workflow shared with the team: 30+ Claude Code skills, hooks and review gates, so AI-written code is tested and reviewed before merge.
+- Wrote an MCP server that runs parallel agent sessions in Docker containers, each on its own git worktree.
+- Built data-heavy dashboards on GraphQL (Apollo Client) with server-driven filtering, bulk actions and pagination.
+- Contributed components and icons to the product's Tailwind design system.
+- Own features end to end: GraphQL API, database changes, Node.js background jobs, tests, rollout, and monitoring in Sentry and Datadog.
 
-Started in the Resume World team shipping AI-powered features (AI Resume Builder and Resume Review), then moved to the User Acquisition team, owning frontend engineering and a large share of the PHP backend work for SEO, conversion optimization, and growth tools that directly drive platform revenue.
+### JobLeads
 
-- Built and optimized high-converting landing pages and SEO-driven content pages, directly impacting user acquisition metrics and organic traffic growth
-- Implemented A/B testing frameworks and conversion experiments across the acquisition funnel, translating test results into measurable improvements in sign-up and activation rates
-- Developed internal marketing and growth tools used by the acquisition team to scale campaigns and automate workflows
-- Optimized Core Web Vitals and page performance for SEO ranking signals, achieving 90+ Lighthouse scores across key landing pages
-- Architected and shipped AI Resume Builder and AI Resume Review features with NLP-driven scoring, auto-suggestions, and intelligent formatting, now a core product differentiator
-- Designed a reusable component library using Vue 3 Composition API, cutting new feature development time by ~30%
-- Reduced page load time by ~35% through code-splitting, lazy loading, and caching optimizations
-- Worked on the Vue 2 to Vue 3 migration, modernizing the codebase to Composition API and improving maintainability across the platform
+Hamburg, Germany (Remote)
 
-### Frontend Software Engineer, Simplified
-11/2021 - 07/2024 · San Francisco, United States, remote
+Frontend Software Engineer
 
-Primary owner of the AI Photo/Video Editor module, the most technically complex part of the platform, built on Canvas with Fabric.js. Part of a 20+ engineer frontend team.
+Jul 2024 - Jun 2026
 
-- Owned end-to-end development of the AI Photo/Video/Audio Editor: real-time image/video/audio processing, layering systems, filters, transformations, Canvas rendering, audio waveform editing, and AI-powered enhancements using Fabric.js
-- Designed the frontend layer for AI-powered editor features: the UI that translates AI outputs into intuitive user interactions, handling edge cases and fallbacks that require human UX judgment
-- Worked directly with the CTO on technical prioritization, resource allocation, and roadmap planning for the editor product
-- Conducted daily code reviews across the frontend team, identifying architectural issues early and maintaining consistent quality standards across 20+ engineers
-- Mentored 3+ junior engineers with structured guidance on Canvas internals, frontend best practices, and complex problem solving
-- Built and maintained the real-time WebSocket communication layer for live collaborative interactions within the editor
-- Evaluated and integrated emerging AI capabilities and frontend frameworks for browser-based creative tools
-- Collaborated with product, design, QA, and backend teams to translate user needs into technical solutions
+- Cut page load time by ~35% with code splitting, lazy loading and caching.
+- Cut development time by ~30% with a reusable Vue 3 and TypeScript component library.
+- Architected the acquisition site in Nuxt: 200+ server-rendered SEO and marketing pages, plus an editor the SEO and Marketing teams use to add pages themselves.
+- Architected the blog on Nuxt Content with a CMS and Claude commands, so the Content team publishes and edits posts itself.
+- Built AI Resume Builder and AI Resume Review: scoring, suggestions and formatting.
+- Ran A/B tests across the acquisition funnel that improved sign-up and activation rates.
+- Brought the whole site to WCAG 2.1 AA: semantic HTML, ARIA and keyboard navigation.
+- Contributed fixes upstream to Nuxt Content and Nuxt Studio: 11 pull requests, 6 merged.
+- Worked on the Vue 2 to Vue 3 migration, modernizing the codebase to Composition API and improving maintainability across the platform.
 
-### Frontend Software Engineer, ENKE Systems (Warner Music Group, Empire)
-03/2021 - 12/2025 · New York, United States, remote
+### Simplified
 
-Outstaffed engineer through ENKE Systems (employer of record), frontend-first with Node.js/TypeScript backend work, delivering 5 production applications (CRM, CMS, Release Management) for Warner Music Group and Empire, two of the world's largest music companies.
+San Francisco, United States (Remote)
 
-- Developed and shipped 5 enterprise music-industry web applications from initial setup to production deployment and ongoing support, including audio metadata handling, music release workflows, and content management
-- Projects included Warner Chappell Music's Arrow licensing portal (advanced search, audio playback, waveform visualization) and a customized Apache Superset dashboard for supply-chain analytics with custom chart types
-- Directly communicated with Warner Music and Empire business stakeholders: gathering requirements, translating them into technical specifications, and reporting progress across time zones
-- Contributed to architecture planning and tech stack decisions for all 5 projects: component structure, state management patterns, and CI/CD pipelines
-- Conducted systematic code reviews across the multi-project codebase
-- Built frontend features using React, Redux, TypeScript, and Material UI: responsive UI components, SCSS modules, and reusable patterns shared across all applications, plus Node.js/TypeScript backend work on the REST APIs behind them
-- Maintained production applications post-launch within a contracted 4 to 6 hr/month support window
-- Implemented unit and E2E test automation across critical user workflows
-- Led the Angular to React migration across project codebases
+Frontend Software Engineer
 
-### Frontend Software Engineer, Picsart
-03/2018 - 11/2021 · Yerevan, Armenia, hybrid
+Nov 2021 - Jul 2024
 
-Founding frontend engineer on Picsart's Creative Photo Editor, built from scratch using Canvas (Konva.js) in a 50-person team with 28 engineers. Picsart is used by 400M+ people worldwide.
+- Primary owner of the AI Photo/Video/Audio Editor, built on Canvas with Fabric.js: the most technically complex part of the platform, in a team of 20+ frontend engineers.
+- Owned its development end to end: real-time processing, layering systems, filters, transformations, Canvas rendering, audio waveform editing and AI-powered enhancements, with rendering tuned for large projects.
+- Designed the interface for AI editor features, including edge cases and fallbacks.
+- Built the WebSocket layer for live collaboration in the editor.
+- Worked directly with the CTO on priorities and technical design, and mentored 3+ junior engineers.
+- Turned Figma designs and user needs into shipped features with product managers and designers, and coordinated APIs and releases with backend and QA.
 
-- Part of the founding team that built Picsart's online Photo Editor from the very first line of code, architecting Canvas-based features with Konva.js, React, Redux, TypeScript, and ReactJSS
-- Developed core editor features including brushes, filters, layers, text tools, and image transformations
-- Independently built and deployed 5 WeChat mini-applications, expanding Picsart's presence to the WeChat ecosystem
-- Contributed to code reviews, sprint planning, and architecture discussions during the product's early growth phase
-- Helped drive the team's transition from Kanban to Scrum
+### ENKE Systems
 
-### Frontend Software Engineer, Freelance / Contract / Volunteer Projects
-09/2018 - 07/2024 · Remote
+New York, United States (Remote), outstaffed to Warner Music Group and Empire
 
-15+ projects across fintech, blockchain, real estate, multiplatform, and gaming, as sole developer or within small teams, with full frontend ownership from architecture to deployment. Clients and projects include Libertex (trading platform), Sberbank (online school), Factoring, Hellopay, GamesBoost42, Stihi, CW, Savva (crypto exchange, PulseChain bridge), Edi-Real (Electron, React Native), Boo (C++ via WebAssembly), Arburg (Qt QML, Python), Dats, Bet Andreas (Next.js SSR), Vecteezy and BookedBy.
+Frontend Software Engineer
+
+Mar 2021 - Dec 2025
+
+- Built and shipped 5 production applications, from first setup to support after launch.
+- Supported them after launch, contracted for 4-6 hours per month: bug fixes and enhancements.
+- Directly communicated with Warner Music and Empire business stakeholders: gathering requirements, translating them into technical specifications, and reporting progress across time zones.
+- Frontend architecture and tech stack decisions for all 5 projects with team leads and DevOps: component structure, state management patterns, and CI/CD pipelines with Docker on AWS.
+- Applications included Warner Chappell Music's Arrow licensing portal (advanced search, audio playback, waveform display) and a custom Apache Superset dashboard for supply-chain analytics.
+- Led the Angular to React migration across project codebases as technical lead, modernizing the frontend and improving productivity.
+- Added unit and E2E tests (Jest, Cypress, Playwright) to CI, run before every release.
+
+### Picsart
+
+Yerevan, Armenia (Hybrid)
+
+Frontend Software Engineer
+
+Mar 2018 - Nov 2021
+
+- Founding frontend engineer on Picsart's web photo editor, built from the first line of code with Konva.js, React and TypeScript. Picsart had 150M+ monthly users in 2021.
+- Built core editor tools: brushes, filters, layers, text and image transforms.
+- Built and launched 5 WeChat mini apps independently.
+- Adapted to and helped drive the team's transition from Kanban to Scrum, improving sprint predictability and delivery cadence.
+
+## Projects
+
+### [inflyu](https://inflyu.com)
+
+Solo-built AI product, frontend to backend
+
+2025 - Present
+
+- Designed, built and launched it alone: web app, Expo mobile app, payments. Nearly 20,000 users.
+- Built image and video editors, a node-based canvas, and a router over 25 AI models with automatic fallback.
+- Built RAG search over prompts, styles and personas (Pinecone), Stripe subscriptions with a credits ledger, and a job queue with safe retries and automatic refunds.
+- Stack: Next.js, React, TypeScript, Zustand, TanStack Query, Node.js, PostgreSQL, Prisma, Vercel, Cloudflare.
+
+### [career-agents](https://github.com/surohak/career-agents)
+
+Open-source Claude Code plugin: 72 skills that keep LinkedIn, CV and website in sync
+
+## Freelance Projects
+
+Sep 2018 - Present
+
+- **Libertex:** frontend for a fintech trading platform serving stocks, CFDs, Forex and cryptocurrency markets, during a legacy codebase modernization | Vue, Backbone.js, TypeScript, Drupal
+- **Sberbank:** complex data visualizations and modular UI components for the Online School platform of Russia's largest bank | React, Effector.js, GraphQL, Apollo Client, Chart.js, Storybook, SCSS
+- **Factoring, Hellopay, GamesBoost42:** CRM and CMS applications for fintech clients and a gaming-funding admin dashboard, with data-heavy dashboards, reporting and complex form workflows | React, Redux, Tailwind CSS, Material UI
+- **Stihi, CW, Savva:** cryptocurrency exchange platform with real-time trading, live price feeds and blockchain integration, plus a cross-chain bridge on PulseChain | React, MobX, Axios, Quill, EOSJS, Web3, SCSS, Styled Components
+- **Edi-Real:** full multiplatform application (desktop, web, mobile) for real estate property management, with Big Data visualization on all three | React, Electron, React Native, Redux
+- **Boo:** cross-platform applications that bring C++ libraries to the web through WebAssembly, with interactive maps and geolocation | C++, Qt QML, WebAssembly, Leaflet.js, React, Electron
+- **Arburg:** 3D printer app forked from Ultimaker Cura, bridging Python backend and frontend | Python, Qt QML, React
+- **Dats, Bet Andreas:** frontend for sports betting platforms with server-side rendering, live odds updates and optimized performance | React, Redux, Next.js, TypeScript, WebSockets, Axios, Lodash.js, SCSS, Core UI
+- **Vecteezy:** frontend for a stock media and vector graphics marketplace with advanced search | React, TypeScript, Redux
+- **BookedBy:** frontend for an all-in-one salon management platform with booking and reporting | React, TypeScript, Node.js
 
 ## Skills
 
-- Main: TypeScript, JavaScript, React, Next.js, Vue, Nuxt.js, Canvas (2D), React Flow, Redux, Qt QML
-- HTML5 Canvas: Konva.js, Fabric.js, image/video processing, real-time rendering, layering systems, filters, transformations
-- AI & Agentic: Claude Code (skills, hooks, subagents), Cursor, Codex, MCP (custom servers), agent orchestration, model routing, review gates, LLM API integration (Claude, OpenAI), RAG (Pinecone, embeddings)
-- MCP & CLI: Atlassian MCP (Jira, Confluence), Playwright MCP, Chrome DevTools MCP, Figma MCP, Slack MCP, Sentry MCP, Grafana MCP, Context7, Neon MCP, Cloudflare MCP, custom MCP servers, GitHub CLI, GitLab CLI, Atlassian CLI, Vercel CLI, Wrangler, AWS CLI, gcloud, kubectl
-- State management: Redux (Toolkit), MobX, Zustand, Recoil, Effector.js, Vuex, Pinia
-- UI components: shadcn/ui, Radix UI, Headless UI, Material UI, Chakra UI, Ant Design, Vuetify, Core UI
-- Styles: CSS, SCSS, SASS, LESS, Styled Components, Tailwind CSS, React JSS, PostCSS, Framer Motion
-- Design engineering: Figma to Code Agent, design systems, design tokens, Figma, Figma Dev Mode, Storybook, web accessibility (WCAG), Core Web Vitals, Lighthouse
-- Build tools: Webpack, Vite, Rollup
-- Tests: unit, integration, E2E, Cypress, Playwright, React Testing Library, Vitest, Jest
-- Mobile & multiplatform: React Native, Expo, Expo Router, Reanimated, mobile architecture (shared web + mobile monorepo), Electron.js, Qt QML, WeChat Mini Apps
-- SSR/SSG: Next.js (SSR, SSG, CSR), Nuxt.js (SSR, SSG), React Server Components, streaming SSR
-- API & data: React Query (TanStack Query), Zod, GraphQL, Apollo Client, REST APIs, WebSocket, Firebase
-- Data visualization: Chart.js, Apache ECharts, Apache Superset, Recharts, Leaflet.js
-- Other: WebAssembly, Node.js, Express.js, PHP, PostgreSQL, React Hook Form, Turborepo, Prisma, Docker, micro-frontends, Web Workers, performance optimization, code review
-- Methodologies: Agile, Scrum, Kanban, CI/CD
-- Leadership: technical mentoring, code reviews, stakeholder communication, architecture planning
-
-## Open source
-
-- [career-agents](https://github.com/surohak/career-agents): Claude Code plugin that keeps LinkedIn, CV and personal website in sync, with read-only agents and human-approved writes
-- [autonomous-dev-agent](https://github.com/surohak/autonomous-dev-agent): local macOS agent that drives Cursor CLI from Jira/GitHub tickets to merge requests, with Telegram/Slack approvals
+- **Frontend:** React, Next.js (SSR, SSG, App Router, Server Components), Vue, Nuxt, TypeScript, JavaScript, HTML, CSS, React Hook Form, Angular (migration to React)
+- **AI and agentic:** Claude Code (skills, hooks, subagents), Cursor, Codex, MCP servers, agent orchestration, model routing, review gates, LLM APIs (Claude, OpenAI), RAG (Pinecone, embeddings)
+- **Canvas and visual editors:** Canvas 2D, Konva.js, Fabric.js, React Flow, image and video processing, real-time rendering, filters, transformations
+- **State and data:** Redux Toolkit, MobX, Zustand, Recoil, Effector.js, Vuex, Pinia, TanStack Query, GraphQL (Apollo), REST APIs, WebSocket, Zod, Firebase, Axios
+- **UI libraries and styling:** Tailwind CSS, SCSS, SASS, LESS, Styled Components, React JSS, PostCSS, Framer Motion, shadcn/ui, Radix UI, Headless UI, Material UI, Chakra UI, Ant Design, Vuetify, Core UI
+- **Design and accessibility:** Figma, responsive layouts, accessibility (WCAG 2.1 AA, ARIA)
+- **Data visualization:** Chart.js, Apache ECharts, Apache Superset, Recharts, Leaflet.js, maps
+- **Architecture and performance:** micro-frontends, monorepos (Turborepo), Web Workers, WebAssembly, performance optimization, Core Web Vitals, algorithms, data structures
+- **Backend:** Node.js, Express.js, PHP, PostgreSQL, SQL, Prisma, Stripe, background jobs, serverless (QStash)
+- **Security:** secure input validation and sanitization, XSS prevention
+- **Testing and build:** unit, integration and E2E tests, Jest, Vitest, React Testing Library, Playwright, Cypress, Webpack, Vite, Rollup
+- **Cloud and monitoring:** CI/CD (GitHub Actions), Docker, AWS, Vercel, Cloudflare, Sentry, Datadog, PostHog (feature flags, product analytics)
+- **Mobile and desktop:** React Native, Expo, Expo Router, Reanimated, mobile architecture (shared web and mobile monorepo), Electron, Qt QML, WeChat mini apps
+- **Ways of working:** Agile, Scrum, Kanban, code review, cross-functional collaboration, remote-first async work, technical documentation
+- **Languages:** Armenian (native), English (full professional), Russian (full professional), Spanish (elementary)
 
 ## Education
 
-Yerevan State University, Bachelor of Informatics and Applied Mathematics, 2013 - 2020
-
-## Languages
-
-Armenian (native), English (full professional), Russian (full professional), Spanish (elementary)
+Yerevan State University  
+Bachelor of Informatics and Applied Mathematics  
+2013 - 2020
