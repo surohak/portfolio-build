@@ -4,9 +4,9 @@
 
 React, Next.js, Vue, Nuxt, TypeScript, Node.js | Agentic AI | LLM | RAG | MCP
 
-Yerevan, Armenia · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surhak.vercel.app](https://surhak.vercel.app/)
+Yerevan, Armenia · surhak96@gmail.com · [linkedin.com/in/surhak](https://www.linkedin.com/in/surhak/) · [github.com/surohak](https://github.com/surohak) · [surenhakobyan.dev](https://surenhakobyan.dev/)
 
-PDF version: [Suren_Hakobyan_Senior_Frontend_Engineer.pdf](https://surhak.vercel.app/files/Suren_Hakobyan_Senior_Frontend_Engineer.pdf)
+PDF version: [Suren_Hakobyan_Senior_Frontend_Engineer.pdf](https://surenhakobyan.dev/files/Suren_Hakobyan_Senior_Frontend_Engineer.pdf)
 
 ## Summary
 

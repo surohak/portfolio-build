@@ -5,67 +5,67 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
-    <loc>https://surhak.vercel.app/</loc>
+    <loc>https://surenhakobyan.dev/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/about</loc>
+    <loc>https://surenhakobyan.dev/about</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects</loc>
+    <loc>https://surenhakobyan.dev/projects</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/skills</loc>
+    <loc>https://surenhakobyan.dev/skills</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/contact</loc>
+    <loc>https://surenhakobyan.dev/contact</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/toptal</loc>
+    <loc>https://surenhakobyan.dev/projects/toptal</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/inflyu</loc>
+    <loc>https://surenhakobyan.dev/projects/inflyu</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/jobleads</loc>
+    <loc>https://surenhakobyan.dev/projects/jobleads</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/simplified</loc>
+    <loc>https://surenhakobyan.dev/projects/simplified</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/warner-music</loc>
+    <loc>https://surenhakobyan.dev/projects/warner-music</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://surhak.vercel.app/projects/picsart</loc>
+    <loc>https://surenhakobyan.dev/projects/picsart</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

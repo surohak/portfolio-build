@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /static/
 
-Sitemap: https://surhak.vercel.app/sitemap.xml
+Sitemap: https://surenhakobyan.dev/sitemap.xml

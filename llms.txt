@@ -6,23 +6,23 @@ Contact: surhak96@gmail.com
 
 ## CV
 
-- [CV as Markdown](https://surhak.vercel.app/cv.md): full CV in plain text, same content as the PDF
-- [CV as PDF](https://surhak.vercel.app/files/Suren_Hakobyan_Senior_Frontend_Engineer.pdf)
+- [CV as Markdown](https://surenhakobyan.dev/cv.md): full CV in plain text, same content as the PDF
+- [CV as PDF](https://surenhakobyan.dev/files/Suren_Hakobyan_Senior_Frontend_Engineer.pdf)
 
 ## Pages
 
-- [Home](https://surhak.vercel.app/): overview
-- [About](https://surhak.vercel.app/about): background and how he works
-- [Projects](https://surhak.vercel.app/projects): selected work
-- [Skills](https://surhak.vercel.app/skills): full skills matrix, including AI & agentic tools (Claude Code, MCP, agent orchestration, model routing, review gates, RAG), MCP servers and CLIs, and mobile (React Native, Expo)
-- [Contact](https://surhak.vercel.app/contact)
+- [Home](https://surenhakobyan.dev/): overview
+- [About](https://surenhakobyan.dev/about): background and how he works
+- [Projects](https://surenhakobyan.dev/projects): selected work
+- [Skills](https://surenhakobyan.dev/skills): full skills matrix, including AI & agentic tools (Claude Code, MCP, agent orchestration, model routing, review gates, RAG), MCP servers and CLIs, and mobile (React Native, Expo)
+- [Contact](https://surenhakobyan.dev/contact)
 
 ## Case studies
 
-- [Toptal: ATS workflow builder](https://surhak.vercel.app/projects/toptal): node-based workflow builder (React Flow), GraphQL dashboards, design system, agentic engineering setup (Claude Code skills, hooks, review gates, model routing) and an MCP server for the internal agent platform
-- [JobLeads: AI resume product, then growth frontend](https://surhak.vercel.app/projects/jobleads): AI Resume Builder and Review, SEO, A/B tests, 90+ Lighthouse
-- [Simplified: AI photo/video/audio editor](https://surhak.vercel.app/projects/simplified): Canvas with Fabric.js, real-time processing, WebSocket collaboration
-- [Picsart: Creative Photo Editor from line one](https://surhak.vercel.app/projects/picsart): Canvas with Konva.js, 150M+ monthly users in 2021, WeChat mini-apps
+- [Toptal: ATS workflow builder](https://surenhakobyan.dev/projects/toptal): node-based workflow builder (React Flow), GraphQL dashboards, design system, agentic engineering setup (Claude Code skills, hooks, review gates, model routing) and an MCP server for the internal agent platform
+- [JobLeads: AI resume product, then growth frontend](https://surenhakobyan.dev/projects/jobleads): AI Resume Builder and Review, SEO, A/B tests, 90+ Lighthouse
+- [Simplified: AI photo/video/audio editor](https://surenhakobyan.dev/projects/simplified): Canvas with Fabric.js, real-time processing, WebSocket collaboration
+- [Picsart: Creative Photo Editor from line one](https://surenhakobyan.dev/projects/picsart): Canvas with Konva.js, 150M+ monthly users in 2021, WeChat mini-apps
 
 ## Elsewhere
 
