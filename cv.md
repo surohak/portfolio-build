@@ -39,6 +39,7 @@ Jul 2024 - Jun 2026
 
 - Cut page load time by ~35% with code splitting, lazy loading and caching, reaching 90+ Lighthouse scores on key landing pages.
 - Cut development time by ~30% with a reusable Vue 3 and TypeScript component library.
+- Built and documented design system components in Storybook: Button, IconButton, Checkbox, Radio, Switch, Dropdown, Chip, Badge, Accordion and many others.
 - Architected the acquisition site in Nuxt: 200+ server-rendered SEO and marketing pages, plus an editor the SEO and Marketing teams use to add pages themselves.
 - Architected the blog on Nuxt Content with a CMS and Claude commands, so the Content team publishes and edits posts itself.
 - Built AI Resume Builder and AI Resume Review: scoring, suggestions and formatting.
