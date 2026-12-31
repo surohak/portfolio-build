@@ -1,6 +1,6 @@
 # Suren Hakobyan
 
-> Senior Frontend Engineer and Forward Deployed Engineer (React, Next.js, Vue, Nuxt, TypeScript, Node.js, agentic AI) based in Yerevan, Armenia, working remotely. Builds the hard part of product UI: canvas editors, node-based workflow builders and AI features in production. Works agent-first every day with Claude Code, Cursor, Codex, MCP servers and CLIs, and builds the system around coding agents: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and an MCP server that runs parallel agent sessions in containers. Currently at Toptal, and founder of inflyu (inflyu.com), an independently built AI Studio with nearly 20k users; previously JobLeads, Simplified, ENKE Systems (Warner Music Group, Empire) and Picsart (founding frontend engineer on the Photo Editor).
+> Senior Frontend Engineer and Forward Deployed Engineer (React, Next.js, Vue, Nuxt, TypeScript, Node.js, agentic AI) based in Yerevan, Armenia, working remotely. Builds the hard part of product UI: canvas editors, node-based workflow builders and AI features in production. Works agent-first every day with Claude Code, Cursor, Codex, MCP servers and CLIs, and builds the system around coding agents: 30+ composable Claude Code skills, hooks and review gates, model routing by task, and an MCP server that runs parallel agent sessions in containers. Currently at Toptal, and founder of inflyu (inflyu.com), an independently built AI Studio with nearly 20k users, including the Inflyu SDK (inflyu.com/sdk), a React and TypeScript image mask editor sold with source code; previously JobLeads, Simplified, ENKE Systems (Warner Music Group, Empire) and Picsart (founding frontend engineer on the Photo Editor).
 
 Contact: surhak96@gmail.com
 
@@ -29,4 +29,5 @@ Contact: surhak96@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/surhak/)
 - [GitHub](https://github.com/surohak)
 - [career-agents](https://github.com/surohak/career-agents): open-source Claude Code plugin for keeping CV, LinkedIn and site in sync
-- [autonomous-dev-agent](https://github.com/surohak/autonomous-dev-agent): open-source local agent from Jira ticket to merge request
+- [autonomous-dev-agent](https://github.com/surohak/autonomous-dev-agent): open-source local agent from Jira or GitHub ticket to merge request
+- [AI Loopkit (Idea2Ship)](https://github.com/surohak/loopkit): Claude Code plugin, 17 skills that take a full-stack app from idea to launch, then health, support and analytics
